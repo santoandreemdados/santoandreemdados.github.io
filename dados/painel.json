@@ -8,6 +8,180 @@
       "empenhado": 411960903547,
       "liquidado": 355136127840,
       "pago": 344930061080,
+      "detalhamento": {
+        "versao": 1,
+        "receitasPorOrigem": {
+          "tributos": 179503753613,
+          "uniao": 39499947496,
+          "estado": 76407398321,
+          "demais": 101482897834
+        },
+        "funcoes": [
+          {
+            "nome": "Legislativa",
+            "dotacaoInicial": 9954200000,
+            "dotacaoAtualizada": 10825800000,
+            "empenhado": 8533739941,
+            "liquidado": 7748023235
+          },
+          {
+            "nome": "Judiciária",
+            "dotacaoInicial": 2879500000,
+            "dotacaoAtualizada": 2957459976,
+            "empenhado": 1593581027,
+            "liquidado": 1565781143
+          },
+          {
+            "nome": "Administração",
+            "dotacaoInicial": 87348900000,
+            "dotacaoAtualizada": 84740873186,
+            "empenhado": 59293095309,
+            "liquidado": 50937748962
+          },
+          {
+            "nome": "Defesa Nacional",
+            "dotacaoInicial": 47200000,
+            "dotacaoAtualizada": 46900000,
+            "empenhado": 38555031,
+            "liquidado": 35667481
+          },
+          {
+            "nome": "Segurança Pública",
+            "dotacaoInicial": 9638100000,
+            "dotacaoAtualizada": 9369699849,
+            "empenhado": 6701705515,
+            "liquidado": 6470603376
+          },
+          {
+            "nome": "Assistência Social",
+            "dotacaoInicial": 9536600000,
+            "dotacaoAtualizada": 10460952125,
+            "empenhado": 8360122678,
+            "liquidado": 7564201495
+          },
+          {
+            "nome": "Previdência Social",
+            "dotacaoInicial": 52687500000,
+            "dotacaoAtualizada": 52687500000,
+            "empenhado": 43610323109,
+            "liquidado": 41490530783
+          },
+          {
+            "nome": "Saúde",
+            "dotacaoInicial": 110558300000,
+            "dotacaoAtualizada": 119462569250,
+            "empenhado": 93676409789,
+            "liquidado": 87654150356
+          },
+          {
+            "nome": "Trabalho",
+            "dotacaoInicial": 1323200000,
+            "dotacaoAtualizada": 1780136524,
+            "empenhado": 1075421898,
+            "liquidado": 689819223
+          },
+          {
+            "nome": "Educação",
+            "dotacaoInicial": 89269900000,
+            "dotacaoAtualizada": 92850892071,
+            "empenhado": 82359488339,
+            "liquidado": 76111336981
+          },
+          {
+            "nome": "Cultura",
+            "dotacaoInicial": 5821100000,
+            "dotacaoAtualizada": 5957483600,
+            "empenhado": 3316334223,
+            "liquidado": 2961907932
+          },
+          {
+            "nome": "Direitos da Cidadania",
+            "dotacaoInicial": 519400000,
+            "dotacaoAtualizada": 598172000,
+            "empenhado": 503046991,
+            "liquidado": 478517958
+          },
+          {
+            "nome": "Urbanismo",
+            "dotacaoInicial": 29380700000,
+            "dotacaoAtualizada": 30032612921,
+            "empenhado": 19836280692,
+            "liquidado": 11324840937
+          },
+          {
+            "nome": "Habitação",
+            "dotacaoInicial": 6932300000,
+            "dotacaoAtualizada": 5788240214,
+            "empenhado": 3504801709,
+            "liquidado": 3003596529
+          },
+          {
+            "nome": "Saneamento",
+            "dotacaoInicial": 16251400000,
+            "dotacaoAtualizada": 18718620632,
+            "empenhado": 12167324106,
+            "liquidado": 11532940360
+          },
+          {
+            "nome": "Gestão Ambiental",
+            "dotacaoInicial": 21750600000,
+            "dotacaoAtualizada": 21332100000,
+            "empenhado": 19138423636,
+            "liquidado": 14943455285
+          },
+          {
+            "nome": "Ciência e Tecnologia",
+            "dotacaoInicial": 1515000000,
+            "dotacaoAtualizada": 1659260000,
+            "empenhado": 627878444,
+            "liquidado": 593402721
+          },
+          {
+            "nome": "Transporte",
+            "dotacaoInicial": 25547400000,
+            "dotacaoAtualizada": 33876916397,
+            "empenhado": 30351217907,
+            "liquidado": 16537325531
+          },
+          {
+            "nome": "Desporto e Lazer",
+            "dotacaoInicial": 5062900000,
+            "dotacaoAtualizada": 5465472211,
+            "empenhado": 3220401525,
+            "liquidado": 3215861018
+          },
+          {
+            "nome": "Encargos Especiais",
+            "dotacaoInicial": 17998400000,
+            "dotacaoAtualizada": 15728621553,
+            "empenhado": 14052751678,
+            "liquidado": 10276416534
+          },
+          {
+            "nome": "Reserva de Contingência",
+            "dotacaoInicial": 3766600000,
+            "dotacaoAtualizada": 2488573408,
+            "empenhado": 0,
+            "liquidado": 0
+          }
+        ],
+        "subfuncoesCultura": [
+          {
+            "nome": "Patrimônio Histórico Artístico e Arqueológico",
+            "dotacaoInicial": 2342600000,
+            "dotacaoAtualizada": 2531729300,
+            "empenhado": 1255085443,
+            "liquidado": 996251876
+          },
+          {
+            "nome": "Difusão Cultural",
+            "dotacaoInicial": 3478500000,
+            "dotacaoAtualizada": 3425754300,
+            "empenhado": 2061248780,
+            "liquidado": 1965656056
+          }
+        ]
+      },
       "atualizadoEm": "2026-12-14"
     },
     {
@@ -18,6 +192,236 @@
       "empenhado": 424501852639,
       "liquidado": 406197808537,
       "pago": 389602419646,
+      "detalhamento": {
+        "versao": 1,
+        "receitasPorOrigem": {
+          "tributos": 193237468768,
+          "uniao": 43459579711,
+          "estado": 84138831457,
+          "demais": 109505140673
+        },
+        "funcoes": [
+          {
+            "nome": "Legislativa",
+            "dotacaoInicial": 8822700000,
+            "dotacaoAtualizada": 9363121243,
+            "empenhado": 9363121243,
+            "liquidado": 9029819158
+          },
+          {
+            "nome": "Judiciária",
+            "dotacaoInicial": 2977500000,
+            "dotacaoAtualizada": 3152104167,
+            "empenhado": 3035338644,
+            "liquidado": 2966637203
+          },
+          {
+            "nome": "Essencial à Justiça",
+            "dotacaoInicial": 0,
+            "dotacaoAtualizada": 0,
+            "empenhado": 0,
+            "liquidado": 0
+          },
+          {
+            "nome": "Administração",
+            "dotacaoInicial": 88767700000,
+            "dotacaoAtualizada": 82805229945,
+            "empenhado": 70061278076,
+            "liquidado": 65338692666
+          },
+          {
+            "nome": "Defesa Nacional",
+            "dotacaoInicial": 48400000,
+            "dotacaoAtualizada": 42718959,
+            "empenhado": 40551188,
+            "liquidado": 39055988
+          },
+          {
+            "nome": "Segurança Pública",
+            "dotacaoInicial": 8762400000,
+            "dotacaoAtualizada": 8914265996,
+            "empenhado": 7617088184,
+            "liquidado": 7546815973
+          },
+          {
+            "nome": "Relações Exteriores",
+            "dotacaoInicial": 0,
+            "dotacaoAtualizada": 0,
+            "empenhado": 0,
+            "liquidado": 0
+          },
+          {
+            "nome": "Assistência Social",
+            "dotacaoInicial": 8565600000,
+            "dotacaoAtualizada": 9814801872,
+            "empenhado": 7951979930,
+            "liquidado": 7797935390
+          },
+          {
+            "nome": "Previdência Social",
+            "dotacaoInicial": 51429000000,
+            "dotacaoAtualizada": 51856400000,
+            "empenhado": 49795564548,
+            "liquidado": 49525993569
+          },
+          {
+            "nome": "Saúde",
+            "dotacaoInicial": 96398500000,
+            "dotacaoAtualizada": 114474598346,
+            "empenhado": 103890921324,
+            "liquidado": 98156854487
+          },
+          {
+            "nome": "Trabalho",
+            "dotacaoInicial": 421100000,
+            "dotacaoAtualizada": 669697107,
+            "empenhado": 381656861,
+            "liquidado": 339241436
+          },
+          {
+            "nome": "Educação",
+            "dotacaoInicial": 82610100000,
+            "dotacaoAtualizada": 86582827306,
+            "empenhado": 84615955883,
+            "liquidado": 84232234045
+          },
+          {
+            "nome": "Cultura",
+            "dotacaoInicial": 3991700000,
+            "dotacaoAtualizada": 3997534317,
+            "empenhado": 2975814491,
+            "liquidado": 2905458497
+          },
+          {
+            "nome": "Direitos da Cidadania",
+            "dotacaoInicial": 282300000,
+            "dotacaoAtualizada": 250750932,
+            "empenhado": 224949132,
+            "liquidado": 223585395
+          },
+          {
+            "nome": "Urbanismo",
+            "dotacaoInicial": 27869300000,
+            "dotacaoAtualizada": 26266217897,
+            "empenhado": 18476353625,
+            "liquidado": 15829013949
+          },
+          {
+            "nome": "Habitação",
+            "dotacaoInicial": 1100000000,
+            "dotacaoAtualizada": 150000000,
+            "empenhado": 0,
+            "liquidado": 0
+          },
+          {
+            "nome": "Saneamento",
+            "dotacaoInicial": 8907500000,
+            "dotacaoAtualizada": 9305225521,
+            "empenhado": 7358192988,
+            "liquidado": 7087835254
+          },
+          {
+            "nome": "Gestão Ambiental",
+            "dotacaoInicial": 21104100000,
+            "dotacaoAtualizada": 23282569643,
+            "empenhado": 20230255853,
+            "liquidado": 18987553210
+          },
+          {
+            "nome": "Ciência e Tecnologia",
+            "dotacaoInicial": 1431000000,
+            "dotacaoAtualizada": 1128215830,
+            "empenhado": 544752766,
+            "liquidado": 353350602
+          },
+          {
+            "nome": "Agricultura",
+            "dotacaoInicial": 157000000,
+            "dotacaoAtualizada": 154067777,
+            "empenhado": 95728577,
+            "liquidado": 95728577
+          },
+          {
+            "nome": "Organização Agrária",
+            "dotacaoInicial": 0,
+            "dotacaoAtualizada": 0,
+            "empenhado": 0,
+            "liquidado": 0
+          },
+          {
+            "nome": "Indústria",
+            "dotacaoInicial": 0,
+            "dotacaoAtualizada": 0,
+            "empenhado": 0,
+            "liquidado": 0
+          },
+          {
+            "nome": "Comércio e Serviços",
+            "dotacaoInicial": 0,
+            "dotacaoAtualizada": 0,
+            "empenhado": 0,
+            "liquidado": 0
+          },
+          {
+            "nome": "Comunicações",
+            "dotacaoInicial": 0,
+            "dotacaoAtualizada": 0,
+            "empenhado": 0,
+            "liquidado": 0
+          },
+          {
+            "nome": "Energia",
+            "dotacaoInicial": 0,
+            "dotacaoAtualizada": 0,
+            "empenhado": 0,
+            "liquidado": 0
+          },
+          {
+            "nome": "Transporte",
+            "dotacaoInicial": 34910600000,
+            "dotacaoAtualizada": 35701029757,
+            "empenhado": 25323902966,
+            "liquidado": 23242097536
+          },
+          {
+            "nome": "Desporto e Lazer",
+            "dotacaoInicial": 5059100000,
+            "dotacaoAtualizada": 5385668190,
+            "empenhado": 3208549012,
+            "liquidado": 3190008254
+          },
+          {
+            "nome": "Encargos Especiais",
+            "dotacaoInicial": 10715000000,
+            "dotacaoAtualizada": 9589274854,
+            "empenhado": 9309897348,
+            "liquidado": 9309897348
+          },
+          {
+            "nome": "Reserva de Contingência",
+            "dotacaoInicial": 1564700000,
+            "dotacaoAtualizada": 199000000,
+            "empenhado": 0,
+            "liquidado": 0
+          }
+        ],
+        "subfuncoesCultura": [
+          {
+            "nome": "Patrimônio Histórico Artístico e Arqueológico",
+            "dotacaoInicial": 414000000,
+            "dotacaoAtualizada": 414000000,
+            "empenhado": 200161850,
+            "liquidado": 173532254
+          },
+          {
+            "nome": "Difusão Cultural",
+            "dotacaoInicial": 3577700000,
+            "dotacaoAtualizada": 3583534317,
+            "empenhado": 2775652641,
+            "liquidado": 2731926243
+          }
+        ]
+      },
       "atualizadoEm": "2026-12-14"
     }
   ],
