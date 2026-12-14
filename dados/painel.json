@@ -1,0 +1,136 @@
+{
+  "orcamento": [
+    {
+      "ano": 2026,
+      "bimestre": 5,
+      "fonte": "https://www2.santoandre.sp.gov.br/images/pdf-portal-pmsa/SFIN/prestacao-de-contas-publicas/ano-calendario/2026/bimestre5/SICONFI_RREO_7813_BIMESTRAL_5_1.pdf",
+      "arrecadado": 396893997264,
+      "empenhado": 411960903547,
+      "liquidado": 355136127840,
+      "pago": 344930061080,
+      "atualizadoEm": "2026-12-14"
+    },
+    {
+      "ano": 2025,
+      "bimestre": 6,
+      "fonte": "https://www2.santoandre.sp.gov.br/images/pdf-portal-pmsa/SFIN/prestacao-de-contas-publicas/ano-calendario/2025/bimestre6/SICONFI_RREO_7813_BIMESTRAL_6_1.pdf",
+      "arrecadado": 430341020609,
+      "empenhado": 424501852639,
+      "liquidado": 406197808537,
+      "pago": 389602419646,
+      "atualizadoEm": "2026-12-14"
+    }
+  ],
+  "sessoes": [
+    {
+      "fonte": "https://camarasempapel.cmsandre.sp.gov.br/sessao-parlamentares.aspx?id=706",
+      "tipo": "Extraordinária",
+      "numero": 1,
+      "data": "2026-12-01",
+      "horario": "18:00",
+      "presentes": 26,
+      "justificadas": 1,
+      "registros": 27,
+      "atualizadoEm": "2026-12-14"
+    },
+    {
+      "fonte": "https://camarasempapel.cmsandre.sp.gov.br/sessao-parlamentares.aspx?id=705",
+      "tipo": "Ordinária",
+      "numero": 76,
+      "data": "2026-12-01",
+      "horario": "15:00",
+      "presentes": 27,
+      "justificadas": 0,
+      "registros": 27,
+      "atualizadoEm": "2026-12-14"
+    },
+    {
+      "fonte": "https://camarasempapel.cmsandre.sp.gov.br/sessao-parlamentares.aspx?id=704",
+      "tipo": "Ordinária",
+      "numero": 75,
+      "data": "2026-12-01",
+      "horario": "09:00",
+      "presentes": 27,
+      "justificadas": 0,
+      "registros": 27,
+      "atualizadoEm": "2026-12-14"
+    },
+    {
+      "fonte": "https://camarasempapel.cmsandre.sp.gov.br/sessao-parlamentares.aspx?id=701",
+      "tipo": "Ordinária",
+      "numero": 74,
+      "data": "2026-11-24",
+      "horario": "15:00",
+      "presentes": 25,
+      "justificadas": 2,
+      "registros": 27,
+      "atualizadoEm": "2026-12-14"
+    },
+    {
+      "fonte": "https://camarasempapel.cmsandre.sp.gov.br/sessao-parlamentares.aspx?id=700",
+      "tipo": "Ordinária",
+      "numero": 73,
+      "data": "2026-11-24",
+      "horario": "09:00",
+      "presentes": 26,
+      "justificadas": 1,
+      "registros": 27,
+      "atualizadoEm": "2026-12-14"
+    },
+    {
+      "fonte": "https://camarasempapel.cmsandre.sp.gov.br/sessao-parlamentares.aspx?id=699",
+      "tipo": "Ordinária",
+      "numero": 72,
+      "data": "2026-11-17",
+      "horario": "15:00",
+      "presentes": 25,
+      "justificadas": 2,
+      "registros": 27,
+      "atualizadoEm": "2026-12-14"
+    },
+    {
+      "fonte": "https://camarasempapel.cmsandre.sp.gov.br/sessao-parlamentares.aspx?id=698",
+      "tipo": "Ordinária",
+      "numero": 71,
+      "data": "2026-11-17",
+      "horario": "09:00",
+      "presentes": 25,
+      "justificadas": 1,
+      "registros": 27,
+      "atualizadoEm": "2026-12-14"
+    },
+    {
+      "fonte": "https://camarasempapel.cmsandre.sp.gov.br/sessao-parlamentares.aspx?id=697",
+      "tipo": "Ordinária",
+      "numero": 70,
+      "data": "2026-11-10",
+      "horario": "15:00",
+      "presentes": 25,
+      "justificadas": 2,
+      "registros": 27,
+      "atualizadoEm": "2026-12-14"
+    },
+    {
+      "fonte": "https://camarasempapel.cmsandre.sp.gov.br/sessao-parlamentares.aspx?id=696",
+      "tipo": "Ordinária",
+      "numero": 69,
+      "data": "2026-11-10",
+      "horario": "09:00",
+      "presentes": 26,
+      "justificadas": 1,
+      "registros": 27,
+      "atualizadoEm": "2026-12-14"
+    },
+    {
+      "fonte": "https://camarasempapel.cmsandre.sp.gov.br/sessao-parlamentares.aspx?id=695",
+      "tipo": "Ordinária",
+      "numero": 68,
+      "data": "2026-11-03",
+      "horario": "15:00",
+      "presentes": 25,
+      "justificadas": 2,
+      "registros": 27,
+      "atualizadoEm": "2026-12-14"
+    }
+  ]
+}
